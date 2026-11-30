@@ -1,5 +1,5 @@
 {
-  "us_index": 5.7481,
+  "us_index": 5.72,
   "regional_indices": {
     "US-West": 9.0666,
     "US-Central": 1.8905,
@@ -115,7 +115,7 @@
     }
   },
   "metadata": {
-    "timestamp": "2026-11-30T04:19:15.256103+00:00",
+    "timestamp": "2026-11-30T05:17:38.299586+00:00",
     "lambda": 3.0,
     "methodology": "ORNN",
     "market_weighted": true,
@@ -154,5 +154,5 @@
       "max": 20.0
     }
   },
-  "timestamp": "2026-11-30T04:19:15.256103+00:00"
+  "timestamp": "2026-11-30T05:17:38.299586+00:00"
 }
