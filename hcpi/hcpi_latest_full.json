@@ -2,12 +2,12 @@
   "us_index": 5.8833,
   "regional_indices": {
     "US-West": 8.5358,
-    "US-Central": 2.5276,
+    "US-Central": 4.8414,
     "US-East": 11.5911
   },
   "regional_liquidities": {
     "US-West": 2.23,
-    "US-Central": 2.46,
+    "US-Central": 1.73,
     "US-East": 3.3
   },
   "regional_details": {
@@ -23,13 +23,13 @@
       }
     },
     "US-Central": {
-      "index": 2.5276,
-      "liquidity": 2.46,
+      "index": 4.8414,
+      "liquidity": 1.73,
       "num_providers": 6,
-      "total_gpus": 9,
+      "total_gpus": 6,
       "price_range": {
         "min": 1.54,
-        "max": 18.76,
+        "max": 15.67,
         "median": 4.29
       }
     },
@@ -65,7 +65,7 @@
       }
     },
     "Major GPU Clouds": {
-      "category_index": 3.44,
+      "category_index": 3.4456,
       "providers": [
         "Lambda Labs",
         "Paperspace"
@@ -73,7 +73,7 @@
       "total_gpus": 3,
       "regional_indices": {
         "US-West": 3.79,
-        "US-Central": 3.09
+        "US-Central": 3.1019
       },
       "regional_liquidities": {
         "US-West": 1.2,
@@ -94,28 +94,28 @@
       }
     },
     "Specialized": {
-      "category_index": 1.9384,
+      "category_index": 2.1887,
       "providers": [
         "Jarvislabs",
         "OVHcloud",
         "Vast.ai",
         "Voltage Park"
       ],
-      "total_gpus": 7,
+      "total_gpus": 4,
       "regional_indices": {
         "US-West": 1.99,
-        "US-Central": 1.7045,
+        "US-Central": 1.6703,
         "US-East": 2.99
       },
       "regional_liquidities": {
         "US-West": 0.9,
-        "US-Central": 4.24,
+        "US-Central": 1.05,
         "US-East": 0.9
       }
     }
   },
   "metadata": {
-    "timestamp": "2026-12-03T10:19:33.245638+00:00",
+    "timestamp": "2026-12-03T11:17:53.519000+00:00",
     "lambda": 3.0,
     "methodology": "ORNN",
     "market_weighted": true,
@@ -132,7 +132,7 @@
     "total_listings": 14,
     "unique_providers": 9,
     "unique_providers_raw": 9,
-    "total_gpus": 17,
+    "total_gpus": 14,
     "regions_covered": [
       "US-West",
       "US-Central",
@@ -154,5 +154,5 @@
       "max": 20.0
     }
   },
-  "timestamp": "2026-12-03T10:19:33.245638+00:00"
+  "timestamp": "2026-12-03T11:17:53.519000+00:00"
 }
