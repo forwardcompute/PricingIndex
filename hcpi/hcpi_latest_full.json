@@ -2,12 +2,12 @@
   "us_index": 5.8377,
   "regional_indices": {
     "US-West": 8.5358,
-    "US-Central": 4.4576,
+    "US-Central": 2.721,
     "US-East": 11.5911
   },
   "regional_liquidities": {
     "US-West": 2.23,
-    "US-Central": 2.56,
+    "US-Central": 1.98,
     "US-East": 3.3
   },
   "regional_details": {
@@ -23,14 +23,14 @@
       }
     },
     "US-Central": {
-      "index": 4.4576,
-      "liquidity": 2.56,
-      "num_providers": 6,
+      "index": 2.721,
+      "liquidity": 1.98,
+      "num_providers": 5,
       "total_gpus": 6,
       "price_range": {
         "min": 1.54,
         "max": 15.67,
-        "median": 3.9899999999999998
+        "median": 3.09
       }
     },
     "US-East": {
@@ -65,19 +65,19 @@
       }
     },
     "Major GPU Clouds": {
-      "category_index": 3.5562,
+      "category_index": 3.44,
       "providers": [
         "Lambda Labs",
         "Paperspace"
       ],
-      "total_gpus": 3,
+      "total_gpus": 2,
       "regional_indices": {
         "US-West": 3.79,
-        "US-Central": 3.357
+        "US-Central": 3.09
       },
       "regional_liquidities": {
         "US-West": 1.2,
-        "US-Central": 1.41
+        "US-Central": 1.2
       }
     },
     "Serverless": {
@@ -94,28 +94,28 @@
       }
     },
     "Specialized": {
-      "category_index": 2.1526,
+      "category_index": 2.0255,
       "providers": [
         "Jarvislabs",
         "OVHcloud",
         "Vast.ai",
         "Voltage Park"
       ],
-      "total_gpus": 4,
+      "total_gpus": 5,
       "regional_indices": {
         "US-West": 1.99,
-        "US-Central": 1.6733,
+        "US-Central": 1.6833,
         "US-East": 2.99
       },
       "regional_liquidities": {
         "US-West": 0.9,
-        "US-Central": 1.27,
+        "US-Central": 2.44,
         "US-East": 0.9
       }
     }
   },
   "metadata": {
-    "timestamp": "2026-12-07T11:14:40.478171+00:00",
+    "timestamp": "2026-12-07T12:21:50.666088+00:00",
     "lambda": 3.0,
     "methodology": "ORNN",
     "market_weighted": true,
@@ -129,7 +129,7 @@
       "Specialized": 0.9,
       "Other": 0.8
     },
-    "total_listings": 14,
+    "total_listings": 13,
     "unique_providers": 9,
     "unique_providers_raw": 9,
     "total_gpus": 14,
@@ -154,5 +154,5 @@
       "max": 20.0
     }
   },
-  "timestamp": "2026-12-07T11:14:40.478171+00:00"
+  "timestamp": "2026-12-07T12:21:50.666088+00:00"
 }
