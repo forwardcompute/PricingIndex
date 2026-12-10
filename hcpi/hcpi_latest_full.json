@@ -2,12 +2,12 @@
   "us_index": 5.8247,
   "regional_indices": {
     "US-West": 9.0666,
-    "US-Central": 2.7695,
+    "US-Central": 4.4701,
     "US-East": 11.5911
   },
   "regional_liquidities": {
     "US-West": 2.0,
-    "US-Central": 2.29,
+    "US-Central": 1.61,
     "US-East": 3.3
   },
   "regional_details": {
@@ -23,13 +23,13 @@
       }
     },
     "US-Central": {
-      "index": 2.7695,
-      "liquidity": 2.29,
+      "index": 4.4701,
+      "liquidity": 1.61,
       "num_providers": 6,
-      "total_gpus": 7,
+      "total_gpus": 6,
       "price_range": {
         "min": 1.54,
-        "max": 15.67,
+        "max": 18.76,
         "median": 4.29
       }
     },
@@ -65,14 +65,14 @@
       }
     },
     "Major GPU Clouds": {
-      "category_index": 3.1019,
+      "category_index": 3.09,
       "providers": [
         "Lambda Labs",
         "Paperspace"
       ],
       "total_gpus": 2,
       "regional_indices": {
-        "US-Central": 3.1019
+        "US-Central": 3.09
       },
       "regional_liquidities": {
         "US-Central": 1.2
@@ -92,28 +92,28 @@
       }
     },
     "Specialized": {
-      "category_index": 2.2899,
+      "category_index": 2.1887,
       "providers": [
         "Jarvislabs",
         "OVHcloud",
         "Vast.ai",
         "Voltage Park"
       ],
-      "total_gpus": 5,
+      "total_gpus": 4,
       "regional_indices": {
         "US-West": 1.99,
-        "US-Central": 2.1227,
+        "US-Central": 1.6703,
         "US-East": 2.99
       },
       "regional_liquidities": {
         "US-West": 0.9,
-        "US-Central": 2.15,
+        "US-Central": 1.05,
         "US-East": 0.9
       }
     }
   },
   "metadata": {
-    "timestamp": "2026-12-10T13:18:10.769083+00:00",
+    "timestamp": "2026-12-10T14:18:47.839947+00:00",
     "lambda": 3.0,
     "methodology": "ORNN",
     "market_weighted": true,
@@ -130,7 +130,7 @@
     "total_listings": 13,
     "unique_providers": 9,
     "unique_providers_raw": 9,
-    "total_gpus": 14,
+    "total_gpus": 13,
     "regions_covered": [
       "US-West",
       "US-Central",
@@ -152,5 +152,5 @@
       "max": 20.0
     }
   },
-  "timestamp": "2026-12-10T13:18:10.769083+00:00"
+  "timestamp": "2026-12-10T14:18:47.839947+00:00"
 }
