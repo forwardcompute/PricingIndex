@@ -2,12 +2,12 @@
   "us_index": 6.2262,
   "regional_indices": {
     "US-West": 9.0666,
-    "US-Central": 3.3897,
+    "US-Central": 3.2062,
     "US-East": 11.5911
   },
   "regional_liquidities": {
     "US-West": 2.0,
-    "US-Central": 2.95,
+    "US-Central": 2.61,
     "US-East": 3.3
   },
   "regional_details": {
@@ -23,8 +23,8 @@
       }
     },
     "US-Central": {
-      "index": 3.3897,
-      "liquidity": 2.95,
+      "index": 3.2062,
+      "liquidity": 2.61,
       "num_providers": 7,
       "total_gpus": 7,
       "price_range": {
@@ -65,17 +65,17 @@
       }
     },
     "Major GPU Clouds": {
-      "category_index": 3.357,
+      "category_index": 3.1019,
       "providers": [
         "Lambda Labs",
         "Paperspace"
       ],
       "total_gpus": 2,
       "regional_indices": {
-        "US-Central": 3.357
+        "US-Central": 3.1019
       },
       "regional_liquidities": {
-        "US-Central": 1.41
+        "US-Central": 1.2
       }
     },
     "Serverless": {
@@ -114,7 +114,7 @@
     }
   },
   "metadata": {
-    "timestamp": "2026-12-15T17:40:26.784079+00:00",
+    "timestamp": "2026-12-15T18:20:21.893071+00:00",
     "lambda": 3.0,
     "methodology": "ORNN",
     "market_weighted": true,
@@ -154,5 +154,5 @@
       "max": 20.0
     }
   },
-  "timestamp": "2026-12-15T17:40:26.784079+00:00"
+  "timestamp": "2026-12-15T18:20:21.893071+00:00"
 }
