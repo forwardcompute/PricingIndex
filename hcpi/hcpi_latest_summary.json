@@ -1,9 +1,9 @@
 {
   "us_index": 6.0535,
-  "timestamp": "2026-12-20T05:12:36.035250+00:00",
+  "timestamp": "2026-12-20T06:19:35.956730+00:00",
   "regional_indices": {
     "US-West": 9.0666,
-    "US-Central": 3.1808,
+    "US-Central": 3.192,
     "US-East": 11.5911
   },
   "total_providers": 10,
