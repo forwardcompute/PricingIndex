@@ -2,12 +2,12 @@
   "us_index": 6.0022,
   "regional_indices": {
     "US-West": 9.0666,
-    "US-Central": 1.794,
+    "US-Central": 2.5276,
     "US-East": 11.5911
   },
   "regional_liquidities": {
     "US-West": 2.0,
-    "US-Central": 5.23,
+    "US-Central": 2.46,
     "US-East": 3.3
   },
   "regional_details": {
@@ -23,10 +23,10 @@
       }
     },
     "US-Central": {
-      "index": 1.794,
-      "liquidity": 5.23,
+      "index": 2.5276,
+      "liquidity": 2.46,
       "num_providers": 6,
-      "total_gpus": 10,
+      "total_gpus": 9,
       "price_range": {
         "min": 1.54,
         "max": 18.76,
@@ -92,28 +92,28 @@
       }
     },
     "Specialized": {
-      "category_index": 1.9493,
+      "category_index": 1.9384,
       "providers": [
         "Jarvislabs",
         "OVHcloud",
         "Vast.ai",
         "Voltage Park"
       ],
-      "total_gpus": 8,
+      "total_gpus": 7,
       "regional_indices": {
         "US-West": 1.99,
-        "US-Central": 1.7583,
+        "US-Central": 1.7045,
         "US-East": 2.99
       },
       "regional_liquidities": {
         "US-West": 0.9,
-        "US-Central": 5.09,
+        "US-Central": 4.24,
         "US-East": 0.9
       }
     }
   },
   "metadata": {
-    "timestamp": "2026-12-21T20:13:30.966684+00:00",
+    "timestamp": "2026-12-21T21:13:05.081782+00:00",
     "lambda": 3.0,
     "methodology": "ORNN",
     "market_weighted": true,
@@ -130,7 +130,7 @@
     "total_listings": 13,
     "unique_providers": 9,
     "unique_providers_raw": 9,
-    "total_gpus": 17,
+    "total_gpus": 16,
     "regions_covered": [
       "US-West",
       "US-Central",
@@ -152,5 +152,5 @@
       "max": 20.0
     }
   },
-  "timestamp": "2026-12-21T20:13:30.966684+00:00"
+  "timestamp": "2026-12-21T21:13:05.081782+00:00"
 }
