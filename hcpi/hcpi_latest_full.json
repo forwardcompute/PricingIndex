@@ -1,14 +1,14 @@
 {
-  "us_index": 6.0369,
+  "us_index": 6.0561,
   "regional_indices": {
     "US-West": 8.5358,
-    "US-Central": 2.7329,
-    "US-East": 7.0842
+    "US-Central": 3.1808,
+    "US-East": 11.5911
   },
   "regional_liquidities": {
     "US-West": 2.23,
-    "US-Central": 3.17,
-    "US-East": 1.98
+    "US-Central": 2.47,
+    "US-East": 3.3
   },
   "regional_details": {
     "US-West": {
@@ -23,10 +23,10 @@
       }
     },
     "US-Central": {
-      "index": 2.7329,
-      "liquidity": 3.17,
+      "index": 3.1808,
+      "liquidity": 2.47,
       "num_providers": 7,
-      "total_gpus": 10,
+      "total_gpus": 7,
       "price_range": {
         "min": 1.54,
         "max": 18.76,
@@ -34,14 +34,14 @@
       }
     },
     "US-East": {
-      "index": 7.0842,
-      "liquidity": 1.98,
-      "num_providers": 5,
-      "total_gpus": 6,
+      "index": 11.5911,
+      "liquidity": 3.3,
+      "num_providers": 4,
+      "total_gpus": 5,
       "price_range": {
-        "min": 0.79,
+        "min": 2.99,
         "max": 12.84,
-        "median": 6.88
+        "median": 9.584999999999999
       }
     }
   },
@@ -95,29 +95,28 @@
       }
     },
     "Specialized": {
-      "category_index": 1.6109,
+      "category_index": 2.1526,
       "providers": [
         "Jarvislabs",
         "OVHcloud",
-        "Scaleway",
         "Vast.ai",
         "Voltage Park"
       ],
-      "total_gpus": 8,
+      "total_gpus": 4,
       "regional_indices": {
         "US-West": 1.99,
-        "US-Central": 1.7045,
-        "US-East": 0.7905
+        "US-Central": 1.6733,
+        "US-East": 2.99
       },
       "regional_liquidities": {
         "US-West": 0.9,
-        "US-Central": 4.24,
+        "US-Central": 1.27,
         "US-East": 0.9
       }
     }
   },
   "metadata": {
-    "timestamp": "2026-12-21T00:36:29.386882+00:00",
+    "timestamp": "2026-12-21T01:19:31.971862+00:00",
     "lambda": 3.0,
     "methodology": "ORNN",
     "market_weighted": true,
@@ -131,10 +130,10 @@
       "Specialized": 0.9,
       "Other": 0.8
     },
-    "total_listings": 16,
-    "unique_providers": 11,
-    "unique_providers_raw": 11,
-    "total_gpus": 19,
+    "total_listings": 15,
+    "unique_providers": 10,
+    "unique_providers_raw": 10,
+    "total_gpus": 15,
     "regions_covered": [
       "US-West",
       "US-Central",
@@ -148,7 +147,6 @@
       "OVHcloud",
       "Paperspace",
       "Replicate",
-      "Scaleway",
       "Together.ai",
       "Vast.ai",
       "Voltage Park"
@@ -158,5 +156,5 @@
       "max": 20.0
     }
   },
-  "timestamp": "2026-12-21T00:36:29.386882+00:00"
+  "timestamp": "2026-12-21T01:19:31.971862+00:00"
 }
