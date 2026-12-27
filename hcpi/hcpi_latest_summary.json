@@ -1,11 +1,11 @@
 {
-  "us_index": 5.9516,
-  "timestamp": "2026-12-27T07:12:56.281578+00:00",
+  "us_index": 5.9662,
+  "timestamp": "2026-12-27T08:15:58.202076+00:00",
   "regional_indices": {
     "US-West": 8.5358,
-    "US-Central": 4.7112,
-    "US-East": 11.5911
+    "US-Central": 2.5276,
+    "US-East": 7.0842
   },
-  "total_providers": 8,
-  "total_gpus": 13
+  "total_providers": 10,
+  "total_gpus": 18
 }
